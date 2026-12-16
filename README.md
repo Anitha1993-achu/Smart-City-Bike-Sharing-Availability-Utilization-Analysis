@@ -1,9 +1,8 @@
 # Smart-City-Bike-Sharing-Availability-Utilization-Analysis
 
 <p align="center">
-  <img src="dashboard.png" width="100%" alt="Smart City Bike Sharing Dashboard">
+  <img src="<img width="606" height="340" alt="bike-sharing-data DASHBOARD" src="https://github.com/user-attachments/assets/d742664b-5b2c-44f2-9706-712b01cb773a" />" width="100%" alt="Smart City Bike Sharing Dashboard">
 </p>
-
 
 ## Project Overview
 This project focuses on analyzing Smart City Bike Sharing data using Microsoft Power BI. The main objective is to understand bike availability, station capacity, station utilization, and station performance through interactive dashboards.
